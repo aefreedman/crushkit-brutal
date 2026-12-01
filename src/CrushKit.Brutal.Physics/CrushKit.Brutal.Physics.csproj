@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <ItemGroup>
     <PackageReference Include="Ahwoo.BRUTAL.Box2D" Version="[2026.10.2]" />
-    <PackageReference Include="ZeroAllocJobScheduler" Version="[1.1.2]" />
+    <PackageReference Include="ZeroAllocJobScheduler" Version="[2.0.1]" />
     <InternalsVisibleTo Include="Physics.Tests" />
   </ItemGroup>
   <Import Project="Notices.props" />

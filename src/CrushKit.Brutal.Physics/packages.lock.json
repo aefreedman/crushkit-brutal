@@ -15,9 +15,12 @@
       },
       "ZeroAllocJobScheduler": {
         "type": "Direct",
-        "requested": "[1.1.2, 1.1.2]",
-        "resolved": "1.1.2",
-        "contentHash": "PKu/zSvwV1fWxt8+CEW15O9OlQ2zB9UoeAaor/aJJ0QeTKxxSjigczYLoVPKjYLAQu3ddZQd7Z3zplVTtUgigQ=="
+        "requested": "[2.0.1, 2.0.1]",
+        "resolved": "2.0.1",
+        "contentHash": "0LUN3nLVSXeg74EUpZiZatgkrCZQIJX+m4VgBc+rA5PRvMfWTHWRmNn0uwoyYuyvfu4cRsJTvDxJfwWcnZblUw==",
+        "dependencies": {
+          "CommunityToolkit.HighPerformance": "8.2.2"
+        }
       },
       "Ahwoo.BRUTAL.Box2D.Native": {
         "type": "Transitive",
