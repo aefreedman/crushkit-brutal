@@ -4,22 +4,25 @@
     "net10.0": {
       "Arch": {
         "type": "Direct",
-        "requested": "[2.1.0, 2.1.0]",
-        "resolved": "2.1.0",
-        "contentHash": "Z9zxQztEvD/c2tsdW+LDm5E3Rd04JKeWRa6S0JOBfEFE7800+JLa7pgMAL6I/hvOY6q93QXvQ6Y+5E/TPc5Tfw==",
+        "requested": "[3.2.0, 3.2.0]",
+        "resolved": "3.2.0",
+        "contentHash": "5AJbkkcROySQawbCgQ6714/2DDmWIT83en0W+kkYUjjdTSbhArighy1T2TGQ4SuUXfPoXmmz7q1UnwkaBspJ7w==",
         "dependencies": {
           "Arch.LowLevel": "1.1.5",
           "Collections.Pooled": "2.0.0-preview.27",
           "CommunityToolkit.HighPerformance": "8.2.2",
           "Microsoft.Extensions.ObjectPool": "7.0.0",
-          "ZeroAllocJobScheduler": "1.1.2"
+          "ZeroAllocJobScheduler": "2.0.1"
         }
       },
       "ZeroAllocJobScheduler": {
         "type": "Direct",
-        "requested": "[1.1.2, 1.1.2]",
-        "resolved": "1.1.2",
-        "contentHash": "PKu/zSvwV1fWxt8+CEW15O9OlQ2zB9UoeAaor/aJJ0QeTKxxSjigczYLoVPKjYLAQu3ddZQd7Z3zplVTtUgigQ=="
+        "requested": "[2.0.1, 2.0.1]",
+        "resolved": "2.0.1",
+        "contentHash": "0LUN3nLVSXeg74EUpZiZatgkrCZQIJX+m4VgBc+rA5PRvMfWTHWRmNn0uwoyYuyvfu4cRsJTvDxJfwWcnZblUw==",
+        "dependencies": {
+          "CommunityToolkit.HighPerformance": "8.2.2"
+        }
       },
       "Arch.LowLevel": {
         "type": "Transitive",
